@@ -10,16 +10,21 @@
 -사용자가 잘못된 값을 입력할 경우 IllegalArgumentException을 발생시킨 후 애플리케이션은 종료되어야 한다.
 
 1. 입력받기
-    - Console 이용해 구분자와 숫자 받기 (문자열)
-        - 한 줄을 통째로 읽어온다.
-        - 사용자가 잘못된 값을 입력할 경우 IllegalArgumentException 발생 어플리케이션 종료
-            - 예를들어 음수값
-
+    -[ ] --- Console 이용해 구분자와 숫자 받기 (문자열)
+        -[ ] --- 한 줄을 통째로 읽어온다.
 
 2. 문제 조건 맞춰 처리
-    - 구분자는 "," ":" {"// \n" 여기 안에 들어간 숫자}
-    - split() 함수를 이용하여 String[] 숫자 넣기
-    - String[] 에 있는 문자열을 숫자형태로 반환.
-    
+    -[ ] --- startsWith, contains이용하여 "//" "\n" 확인
+        -[ ] --- startsWith = true, contains true 이면 char[ ] addDelimiter[2]에 저장
+        -[ ] --- 커스텀 없으면 , : 만 char[] delimiter[1,2] 저장
+    -[ ] --- split() 함수를 이용하여 String[] getNumber로 구분된 문자열 넣기
+    -[ ] --- String[] 에 있는 문자열을 숫자형태로 반환. (int 형태)
+    -[ ] --- 사용자가 잘못된 값을 입력할 경우 IllegalArgumentException 발생 어플리케이션 종료
+
+        -[ ] --- 구분자가 2개 이상 연속될때 구분자 안에 있는 숫자는 0으로 처리한다.
+        -[ ] ---// \n 안에는 구분자가 한개만 들어가야 한다.
+    -[ ] --- String[] 에 있는 모든 숫자의 합을 sum이라 한다. (int 형태)
+        -[ ] --- 음수가 검출되면 IllegalArgumentException 발생 어플리케이션 종료
+
 3. 결과 출력
-    - String[] 에 있는 모든 숫자의 합 출력하기 
+    -[ ] --- sum 을 출력한다.
