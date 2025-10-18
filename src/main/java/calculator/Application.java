@@ -16,7 +16,7 @@ public class Application {
         if (input.startsWith("//") && input.contains("\\n")) {
             String customDelimiter;
             customDelimiter = input.substring(2, input.indexOf("\\n"));
-            regex = "[,:" + Pattern.quote(customDelimiter) + "]";
+            regex = ",|:|" + Pattern.quote(customDelimiter);
             input = input.substring(input.indexOf("\\n") + 2);
         }
         String[] getNumber = input.split(regex);
