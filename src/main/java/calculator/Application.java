@@ -13,5 +13,9 @@ public class Application {
             customDelimiter = input.charAt(2);
         }
         String[] getNumber = input.split("[,:]");
+        int[] number = new int[getNumber.length];
+        for(int i =0;i< number.length;i++){
+            number[i] = Integer.parseInt(getNumber[i]);
+        }
 
 }
