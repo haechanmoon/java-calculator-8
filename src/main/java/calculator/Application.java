@@ -26,6 +26,11 @@ public class Application {
                 throw new IllegalArgumentException("양의 정수가 아닌 값이 포함되어 있습니다.");
             }
 
+            int sum = 0;
+            for (int j = 0; j < number.length; j++) {
+                sum += number[j];
+            }
+
 
         }
 
