@@ -1,6 +1,7 @@
 package calculator;
 
 import camp.nextstep.edu.missionutils.Console;
+import java.util.regex.Pattern;
 
 public class Application {
     public static void main(String[] args) {
@@ -15,7 +16,7 @@ public class Application {
         if (input.startsWith("//") && input.contains("\\n")) {
             String customDelimiter;
             customDelimiter = input.substring(2, input.indexOf("\\n"));
-            regex = "[,:" + customDelimiter + "]";
+            regex = "[,:" + Pattern.quote(customDelimiter) + "]";
             input = input.substring(input.indexOf("\\n") + 2);
         }
         String[] getNumber = input.split(regex);
