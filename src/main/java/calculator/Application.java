@@ -14,8 +14,20 @@ public class Application {
         }
         String[] getNumber = input.split("[,:]");
         int[] number = new int[getNumber.length];
-        for(int i =0;i< number.length;i++){
-            number[i] = Integer.parseInt(getNumber[i]);
+        for (int i = 0; i < number.length; i++) {
+            try {
+                int passNumber = Integer.parseInt(getNumber[i]);
+
+                if (passNumber < 0) {
+                    throw new IllegalArgumentException("음수는 입력할 수 없습니다.");
+                }
+                number[i] = passNumber;
+            }
+
+
         }
+
+
+    }
 
 }
