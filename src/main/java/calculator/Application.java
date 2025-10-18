@@ -16,7 +16,7 @@ public class Application {
             String customDelimiter;
             customDelimiter = input.substring(2, input.indexOf("\n"));
             regex = "[,:" + customDelimiter + "]";
-            input = input.substring(input.indexOf("\n") + 1);
+            input = input.substring(input.indexOf("\n") + 2);
         }
         String[] getNumber = input.split(regex);
         int[] number = new int[getNumber.length];
