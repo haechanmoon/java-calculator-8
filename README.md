@@ -15,13 +15,13 @@
 
 2. 문제 조건 맞춰 처리
    -[o] --- startsWith, contains이용하여 "//" "\n" 확인
-   -[o] --- (startsWith = true && contains true) 이면 char[ ] addDelimiter[2]에 저장
-   -[o] --- 커스텀 없으면 , : 만 char[] delimiter[1,2] 저장
-   -[o] --- split() 함수를 이용하여 String[] getNumber로 구분된 문자열 넣기
-   -[o] --- getNumber 에 있는 문자들을 int[]형태로 number에 저장.
-   -[o] --- 음수가 검출되면 IllegalArgumentException 발생 어플리케이션 종료
-   -[o] --- 정수로 변환이 불가한 경우 IllegalArgumentException 발생 어플리케이션 종료
-   -[o] --- String[] 에 있는 모든 숫자의 합 int sum구현
+    -[ ] --- (startsWith = true && contains true) 이면 String customDelimiter에 커스텀 구분자 저장후 구분자 등록
+     -[o] --- 커스텀 없으면 , : 만 char[] delimiter[1,2] 저장
+     -[o] --- split() 함수를 이용하여 String[] getNumber로 구분된 문자열 넣기
+     -[o] --- getNumber 에 있는 문자들을 int[]형태로 number에 저장.
+     -[o] --- 음수가 검출되면 IllegalArgumentException 발생 어플리케이션 종료
+     -[o] --- 정수로 변환이 불가한 경우 IllegalArgumentException 발생 어플리케이션 종료
+     -[o] --- String[] 에 있는 모든 숫자의 합 int sum구현
 
 3. 결과 출력
    -[o] --- 총 합 int sum 출력.
