@@ -22,6 +22,8 @@ public class Application {
                     throw new IllegalArgumentException("음수는 입력할 수 없습니다.");
                 }
                 number[i] = passNumber;
+            } catch (NumberFormatException e) {
+                throw new IllegalArgumentException("양의 정수가 아닌 값이 포함되어 있습니다.");
             }
 
 
