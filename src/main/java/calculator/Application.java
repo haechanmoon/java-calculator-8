@@ -12,11 +12,11 @@ public class Application {
         }
         String regex;
         regex = "[,:]";
-        if (input.startsWith("//") && input.contains("\n")) {
+        if (input.startsWith("//") && input.contains("\\n")) {
             String customDelimiter;
-            customDelimiter = input.substring(2, input.indexOf("\n"));
+            customDelimiter = input.substring(2, input.indexOf("\\n"));
             regex = "[,:" + customDelimiter + "]";
-            input = input.substring(input.indexOf("\n") + 2);
+            input = input.substring(input.indexOf("\\n") + 2);
         }
         String[] getNumber = input.split(regex);
         int[] number = new int[getNumber.length];
