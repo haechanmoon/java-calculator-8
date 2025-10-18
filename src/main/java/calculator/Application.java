@@ -21,6 +21,8 @@ public class Application {
         }
         String[] getNumber = input.split(regex);
         int[] number = new int[getNumber.length];
+        int sum = 0;
+
         for (int i = 0; i < number.length; i++) {
             try {
                 int checkNumber;
@@ -37,11 +39,9 @@ public class Application {
             } catch (NumberFormatException e) {
                 throw new IllegalArgumentException("양의 정수가 아닌 값이 포함되어 있습니다.");
             }
+            sum += number[i];
         }
-        int sum = 0;
-        for (int j = 0; j < number.length; j++) {
-            sum += number[j];
-        }
+        
         System.out.print("결과 : " + sum);
     }
 }
