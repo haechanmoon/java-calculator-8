@@ -10,13 +10,13 @@
 -사용자가 잘못된 값을 입력할 경우 IllegalArgumentException을 발생시킨 후 애플리케이션은 종료되어야 한다.
 
 1. 입력받기
-   -[o] --- Console 이용해 구분자와 숫자 받기 (문자열)
-   -[o] --- 한 줄을 통째로 읽어온다.
+   -[o] --- Console 이용해 구분자와 숫자 한 줄 통째로 받기 (문자열)
 
 2. 문제 조건 맞춰 처리
-   -[o] --- startsWith, contains이용하여 "//" "\n" 확인
-    -[ ] --- (startsWith = true && contains true) 이면 String customDelimiter에 커스텀 구분자 저장후 구분자 등록
-     -[o] --- 커스텀 없으면 , : 만 char[] delimiter[1,2] 저장
+    -[ ] --- 입력값 공백일 경우 결과 : 0 출력
+     -[o] --- startsWith, contains이용하여 "//" "\n" 확인
+    -[ ] --- (startsWith("//") true && contains("\n") true) 이면 String customDelimiter에 커스텀 구분자 저장후 구분자 등록
+     -[o] --- 커스텀 없으면 , : 만 저장 후 split()함수 이용
      -[o] --- split() 함수를 이용하여 String[] getNumber로 구분된 문자열 넣기
      -[o] --- getNumber 에 있는 문자들을 int[]형태로 number에 저장.
      -[o] --- 음수가 검출되면 IllegalArgumentException 발생 어플리케이션 종료
