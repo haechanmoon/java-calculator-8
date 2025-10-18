@@ -7,12 +7,15 @@ public class Application {
         System.out.println("덧셈할 문자열을 입력해 주세요.");
         String input = Console.readLine();
 
-        char customDelimiter;
-
+        String regex;
+        regex = "[,:]";
         if (input.startsWith("//") && input.contains("\n")) {
-            customDelimiter = input.charAt(2);
+            String customDelimiter;
+            customDelimiter = input.substring(2, input.indexOf("\n"));
+            regex = "[,:" + customDelimiter + "]";
+            input = input.substring(input.indexOf("\n") + 1);
         }
-        String[] getNumber = input.split("[,:]");
+        String[] getNumber = input.split(regex);
         int[] number = new int[getNumber.length];
         for (int i = 0; i < number.length; i++) {
             try {
@@ -32,5 +35,4 @@ public class Application {
         }
         System.out.print("결과 : " + sum);
     }
-
 }
