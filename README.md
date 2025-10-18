@@ -18,7 +18,7 @@
    -[o] --- (startsWith = true && contains true) 이면 char[ ] addDelimiter[2]에 저장
    -[o] --- 커스텀 없으면 , : 만 char[] delimiter[1,2] 저장
    -[o] --- split() 함수를 이용하여 String[] getNumber로 구분된 문자열 넣기
-    -[ ] --- getNumber 에 있는 문자들을 int[]형태로 number에 저장. (int 형태)
+   -[o] --- getNumber 에 있는 문자들을 int[]형태로 number에 저장. (int 형태)
     - [ ] --- 사용자가 잘못된 값을 입력할 경우 IllegalArgumentException 발생 어플리케이션 종료
     -[ ] --- 구분자가 2개 이상 연속될때 구분자 안에 있는 숫자는 0으로 처리한다.
 
