@@ -23,12 +23,17 @@ public class Application {
         int[] number = new int[getNumber.length];
         for (int i = 0; i < number.length; i++) {
             try {
-                int passNumber = Integer.parseInt(getNumber[i]);
+                int checkNumber;
+                if (getNumber[i].isEmpty()) {
+                    checkNumber = 0; // 2. 빈 문자열이면 0을 할당
+                } else {
+                    checkNumber = Integer.parseInt(getNumber[i]); // 3. 아니면 숫자로 변환
+                }
 
-                if (passNumber < 0) {
+                if (checkNumber < 0) {
                     throw new IllegalArgumentException("음수는 입력할 수 없습니다.");
                 }
-                number[i] = passNumber;
+                number[i] = checkNumber;
             } catch (NumberFormatException e) {
                 throw new IllegalArgumentException("양의 정수가 아닌 값이 포함되어 있습니다.");
             }
