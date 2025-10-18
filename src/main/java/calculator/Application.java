@@ -4,12 +4,10 @@ import camp.nextstep.edu.missionutils.Console;
 import java.util.regex.Pattern;
 
 public class Application {
-    public static void main(String[] args) {
-        System.out.println("덧셈할 문자열을 입력해 주세요.");
-        String input = Console.readLine();
+
+    public static int calculate(String input) {
         if (input.isEmpty()) {
-            System.out.print("결과 : 0");
-            return;
+            return 0;
         }
         String regex;
         regex = "[,:]";
@@ -41,7 +39,15 @@ public class Application {
             }
             sum += number[i];
         }
-        
-        System.out.print("결과 : " + sum);
+        return sum;
+
     }
+
+    public static void main(String[] args) {
+        System.out.println("덧셈할 문자열을 입력해 주세요.");
+        String input = Console.readLine();
+        System.out.print("결과 : " + calculate(input));
+    }
+
+
 }
