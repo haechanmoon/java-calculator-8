@@ -19,7 +19,7 @@
    -[o] --- 커스텀 없으면 , : 만 char[] delimiter[1,2] 저장
    -[o] --- split() 함수를 이용하여 String[] getNumber로 구분된 문자열 넣기
    -[o] --- getNumber 에 있는 문자들을 int[]형태로 number에 저장.
-    -[ ] --- 음수가 검출되면 IllegalArgumentException 발생 어플리케이션 종료
+   -[o] --- 음수가 검출되면 IllegalArgumentException 발생 어플리케이션 종료
     -[ ] --- 정수로 변환이 불가한 경우 IllegalArgumentException 발생 어플리케이션 종료
     -[ ] --- String[] 에 있는 모든 숫자의 합을 sum이라 한다. (int 형태)
 
