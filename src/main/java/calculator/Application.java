@@ -21,13 +21,13 @@ public class Application {
         int[] number = new int[getNumber.length];
         int sum = 0;
 
-        for (int i : number) {
+        for (int i = 0; i < number.length; i++) {
             try {
                 int checkNumber;
                 if (getNumber[i].isEmpty()) {
                     checkNumber = 0; // 2. 빈 문자열이면 0을 할당
                 } else {
-                    checkNumber = Integer.parseInt(getNumber[i]); // 3. 아니면 숫자로 변환
+                    checkNumber = Integer.parseInt(getNumber[i].trim()); // 3. 아니면 숫자로 변환
                 }
 
                 if (checkNumber < 0) {
