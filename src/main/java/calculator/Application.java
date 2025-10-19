@@ -24,7 +24,7 @@ public class Application {
         for (int i = 0; i < number.length; i++) {
             try {
                 int checkNumber;
-                if (getNumber[i].isEmpty()) {
+                if (getNumber[i].trim().isEmpty()) {
                     checkNumber = 0; // 2. 빈 문자열이면 0을 할당
                 } else {
                     checkNumber = Integer.parseInt(getNumber[i].trim()); // 3. 아니면 숫자로 변환
